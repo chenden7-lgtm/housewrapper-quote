@@ -13,7 +13,9 @@
   "type": "commonjs",
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",
+    "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "pdf-lib": "^1.17.1"
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.23.1"
   }
 }
